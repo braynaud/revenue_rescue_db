@@ -15,6 +15,7 @@ migrations/
   006_create_webhook_events.sql   ← webhook idempotency log
   007_create_indexes.sql          ← performance indexes
   008_align_schema_with_service.sql ← users_clients, events, and columns the service needs
+  009_create_waitlist.sql         ← website waitlist
 ```
 
 ## Quick start

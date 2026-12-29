@@ -95,6 +95,13 @@ CREATE TABLE webhook_events (
   received_at TIMESTAMPTZ DEFAULT NOW()
 );
 
+-- WAITLIST (people who asked for access on the website)
+CREATE TABLE waitlist (
+  id UUID PRIMARY KEY DEFAULT gen_random_uuid(),
+  email TEXT NOT NULL UNIQUE, -- stored in lower case
+  created_at TIMESTAMPTZ DEFAULT NOW()
+);
+
 -- indexes
 CREATE INDEX idx_invoices_client ON invoices(client_id);
 CREATE INDEX idx_recovery_events_client ON recovery_events(client_id);
@@ -114,3 +121,4 @@ ALTER TABLE recovery_events ENABLE ROW LEVEL SECURITY;
 ALTER TABLE events ENABLE ROW LEVEL SECURITY;
 ALTER TABLE audit_logs ENABLE ROW LEVEL SECURITY;
 ALTER TABLE webhook_events ENABLE ROW LEVEL SECURITY;
+ALTER TABLE waitlist ENABLE ROW LEVEL SECURITY;
