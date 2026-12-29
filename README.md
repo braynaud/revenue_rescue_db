@@ -16,6 +16,7 @@ migrations/
   007_create_indexes.sql          ← performance indexes
   008_align_schema_with_service.sql ← users_clients, events, and columns the service needs
   009_create_waitlist.sql         ← website waitlist
+  010_create_decisions.sql        ← recovery agent suggestions and approvals
 ```
 
 ## Quick start
