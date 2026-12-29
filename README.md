@@ -14,6 +14,7 @@ migrations/
   005_create_audit_logs.sql       ← debugging & event timeline
   006_create_webhook_events.sql   ← webhook idempotency log
   007_create_indexes.sql          ← performance indexes
+  008_align_schema_with_service.sql ← users_clients, events, and columns the service needs
 ```
 
 ## Quick start
