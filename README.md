@@ -32,3 +32,7 @@ Or run migrations in order:
 ```bash
 for f in migrations/*.sql; do psql -d your_database -f "$f"; done
 ```
+
+## Website sign-ups
+
+`supabase/functions/waitlist` saves sign-ups from the one-page website. After changing it, deploy it with `supabase functions deploy waitlist`.
